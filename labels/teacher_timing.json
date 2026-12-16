@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "quantisation": "4-bit NF4",
+  "gpu": "Tesla T4",
+  "batch_size": 16,
+  "headlines_timed": 20000,
+  "headlines_per_second": 2.1886571739825023,
+  "prompt_tokens_per_headline": 257.0088,
+  "output_tokens_per_headline": 1
+}

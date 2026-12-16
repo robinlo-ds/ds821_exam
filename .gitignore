@@ -1,0 +1,7 @@
+# Raw and intermediate data: too large for GitHub, downloaded by notebook 01
+data/
+# API keys
+.env
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
