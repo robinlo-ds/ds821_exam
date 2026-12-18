@@ -1,0 +1,4 @@
+model,macro_f1_minus_llm,ci_low,ci_high
+DistilBERT student,-0.056,-0.122,0.007
+TF-IDF + LR student,-0.24,-0.321,-0.167
+FinBERT (off the shelf),-0.041,-0.118,0.036
