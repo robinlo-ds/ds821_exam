@@ -1,0 +1,4 @@
+,gpu_headlines_per_second,cpu_headlines_per_second,parameters
+TF-IDF + LR,65537.9,29992.3,
+DistilBERT,2809.6,15.9,66955779.0
+FinBERT,1383.1,8.0,109484547.0

@@ -1,0 +1,4 @@
+,accuracy,macro_f1,kappa
+TF-IDF + LR,0.748,0.516,0.34
+DistilBERT,0.752,0.665,0.498
+FinBERT,0.669,0.598,0.38

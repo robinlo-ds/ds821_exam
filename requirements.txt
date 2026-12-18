@@ -4,3 +4,7 @@ pyarrow
 matplotlib
 huggingface_hub
 openpyxl
+scikit-learn
+torch
+transformers
+statsmodels
