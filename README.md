@@ -29,4 +29,4 @@ pip install -r requirements.txt
 
 ## Use of AI
 
-Claude (Anthropic) was used as a coding assistant. See the paper for details.
+Claude (Anthropic) was used as a coding assistant for the notebooks. See the Use of AI declaration in the report.
